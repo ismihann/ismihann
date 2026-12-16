@@ -1,4 +1,4 @@
-<img src="rocket.svg" width="100%"/>
+
 
 <p align="center">
   <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=26&pause=1000&color=36BCF7&center=true&width=700&lines=AI+%26+Data+Engineering+Student;I+build+embodied+AI;LLM+agents+%2B+robotics+%2B+computer+vision" alt="typing banner" />
